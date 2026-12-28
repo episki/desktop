@@ -27,7 +27,7 @@
     "@stylistic/eslint-plugin": "^6.1.1",
     "@types/node": "^24.19.5",
     "dotenv": "^18.0.10",
-    "electron": "^45.4.1",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
     "eslint": "^10.17.0",
     "typescript": "^5.9.3",
